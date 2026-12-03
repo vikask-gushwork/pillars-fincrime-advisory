@@ -1,0 +1,97 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/financial-services",
+      "destination": "/services/financial-services",
+      "permanent": true
+    },
+    {
+      "source": "/fractional-services",
+      "destination": "/services/fractional-services",
+      "permanent": true
+    },
+    {
+      "source": "/fractional-cco-bsa-officer",
+      "destination": "/services/fractional-cco-bsa-officer",
+      "permanent": true
+    },
+    {
+      "source": "/aml-program-development",
+      "destination": "/services/aml-program-development",
+      "permanent": true
+    },
+    {
+      "source": "/bank-secrecy-act-bsa-advisory",
+      "destination": "/services/bank-secrecy-act-bsa-advisory",
+      "permanent": true
+    },
+    {
+      "source": "/sponsor-bank-representation",
+      "destination": "/services/sponsor-bank-representation",
+      "permanent": true
+    },
+    {
+      "source": "/fraud-risk-management",
+      "destination": "/services/fraud-risk-management",
+      "permanent": true
+    },
+    {
+      "source": "/board-executive-advisory",
+      "destination": "/services/board-executive-advisory",
+      "permanent": true
+    },
+    {
+      "source": "/audit-readiness",
+      "destination": "/services/audit-readiness",
+      "permanent": true
+    },
+    {
+      "source": "/risk-assessment",
+      "destination": "/services/risk-assessment",
+      "permanent": true
+    },
+    {
+      "source": "/transaction-monitoring-optimization",
+      "destination": "/services/transaction-monitoring-optimization",
+      "permanent": true
+    },
+    {
+      "source": "/kyc-kyb-program-design",
+      "destination": "/services/kyc-kyb-program-design",
+      "permanent": true
+    },
+    {
+      "source": "/governance-and-oversight",
+      "destination": "/services/governance-and-oversight",
+      "permanent": true
+    },
+    {
+      "source": "/quality-assurance",
+      "destination": "/services/quality-assurance",
+      "permanent": true
+    },
+    {
+      "source": "/payments-compliance",
+      "destination": "/services/payments-compliance",
+      "permanent": true
+    },
+    {
+      "source": "/compliance-tool-selection",
+      "destination": "/services/compliance-tool-selection",
+      "permanent": true
+    }
+  ]
+}
